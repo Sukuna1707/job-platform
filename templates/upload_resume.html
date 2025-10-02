@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+  <div class="max-w-lg mx-auto bg-white p-6 rounded shadow">
+    <h2 class="text-2xl mb-4">Upload resume (PDF) or paste text</h2>
+    <form method="post" enctype="multipart/form-data">
+      <label class="block mb-3">Upload PDF <input type="file" name="resume_file" class="w-full" /></label>
+      <p class="text-sm text-gray-500 my-2">OR paste resume text below</p>
+      <textarea name="resume_text" rows="8" class="w-full p-2 border rounded"></textarea>
+      <div class="mt-4">
+        <button class="bg-indigo-600 text-white px-4 py-2 rounded">Save Resume</button>
+      </div>
+    </form>
+  </div>
+{% endblock %}
